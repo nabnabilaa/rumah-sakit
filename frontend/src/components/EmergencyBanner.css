@@ -1,0 +1,107 @@
+.emergency-banner {
+  width: 100%;
+  padding: var(--spacing-md) 0;
+  text-align: center;
+  font-weight: 500;
+  z-index: 40;
+  animation: slideDown 0.3s ease-out;
+}
+
+.emergency-banner.banner-info {
+  background-color: rgba(14, 165, 233, 0.1);
+  border-bottom: 2px solid var(--color-secondary);
+  color: #0369a1;
+}
+
+.emergency-banner.banner-warning {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-bottom: 2px solid #f59e0b;
+  color: #92400e;
+}
+
+.emergency-banner.banner-danger {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-bottom: 2px solid var(--color-accent);
+  color: #7f1d1d;
+}
+
+.banner-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-md);
+  flex: 1;
+}
+
+.banner-icon {
+  flex-shrink: 0;
+  animation: pulse 2s infinite;
+}
+
+.banner-message {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.banner-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: inherit;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-close:hover {
+  transform: scale(1.1);
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@media (max-width: 640px) {
+  .banner-container {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+
+  .banner-content {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .banner-message {
+    font-size: 0.875rem;
+  }
+}

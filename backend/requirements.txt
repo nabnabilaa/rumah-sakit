@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+motor
+pymongo
+python-dotenv
+pydantic
+PyJWT
+bcrypt
+httpx
+SQLAlchemy>=2.0
+pymysql
